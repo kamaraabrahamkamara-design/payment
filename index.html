@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Live Christmas Party 2026</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --primary: #14532d;
+      --primary-light: #166534;
+      --accent: #b91c1c;
+      --gold: #d97706;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --paid-bg: #dcfce7;
+      --paid-text: #166534;
+      --unpaid-bg: #fef3c7;
+      --unpaid-text: #92400e;
+      --cover-bg: #e0e7ff;
+      --cover-text: #3730a3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, #0f3d21 100%);
+      color: #ffffff;
+      padding: 24px 20px;
+      border-radius: 14px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      border-bottom: 4px solid var(--accent);
+    }
+
+    header h1 {
+      font-size: 1.65rem;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .meta-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.95rem;
+      color: #e5e7eb;
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+
+    .stat-card {
+      background: var(--card);
+      padding: 16px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .stat-value.spent {
+      color: var(--accent);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h2 {
+      font-size: 1.2rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background-color: #f9fafb;
+      font-weight: 600;
+      color: #374151;
+      white-space: nowrap;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background-color: #f9fafb;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .badge-paid {
+      background: var(--paid-bg);
+      color: var(--paid-text);
+    }
+
+    .badge-na {
+      background: var(--unpaid-bg);
+      color: var(--unpaid-text);
+    }
+
+    .badge-cover {
+      background: var(--cover-bg);
+      color: var(--cover-text);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      align-items: end;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #374151;
+    }
+
+    input, select {
+      padding: 9px 11px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 0.94rem;
+      background: #ffffff;
+      color: var(--text);
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(20, 83, 45, 0.12);
+    }
+
+    .btn {
+      padding: 9px 16px;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, opacity 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .btn:hover {
+      opacity: 0.92;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-accent {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: #e5e7eb;
+      color: #1f2937;
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.8rem;
+      border-radius: 6px;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .whatsapp-box {
+      margin-top: 14px;
+      display: none;
+    }
+
+    .whatsapp-box textarea {
+      width: 100%;
+      height: 180px;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #d1d5db;
+      font-family: inherit;
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+      resize: vertical;
+    }
+
+    .empty-msg {
+      color: var(--muted);
+      font-style: italic;
+      text-align: center;
+      padding: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎄 Family Live Christmas Party 2026</h1>
+      <div class="meta-info">
+        <span class="meta-item">📍 Neal's Compound, Dixville, Montserrado County, Liberia</span>
+        <span class="meta-item">📅 December 26, 2026</span>
+        <span class="meta-item">⏰ <span id="eventTimeDisplay">To be shortlisted</span></span>
+        <span class="meta-item">📲 Mobile Money: <strong>0776868357</strong></span>
+      </div>
+    </header>
+
+    <section class="summary-grid">
+      <div class="stat-card">
+        <div class="stat-label">Total Pledged</div>
+        <div class="stat-value" id="totalPledged">$420.00</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Total Collected</div>
+        <div class="stat-value" id="totalCollected">$420.00</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Total Spent</div>
+        <div class="stat-value spent" id="totalSpent">$0.00</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Remaining Balance</div>
+        <div class="stat-value" id="remainingBalance">$420.00</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>👨‍👩‍👧‍👦 Family Contributions</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Pledged (USD)</th>
+              <th>Paid (USD)</th>
+              <th>Method</th>
+              <th>Date</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="contributionsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>💳 Record / Update Contribution</h2>
+      <form id="contributionForm" class="form-grid">
+        <div class="form-group">
+          <label for="contribName">Name</label>
+          <input type="text" id="contribName" placeholder="e.g. Lincoln Brown" required />
+        </div>
+        <div class="form-group">
+          <label for="contribPledged">Pledged (USD)</label>
+          <input type="number" id="contribPledged" step="0.01" min="0" value="0" required />
+        </div>
+        <div class="form-group">
+          <label for="contribPaid">Paid (USD)</label>
+          <input type="number" id="contribPaid" step="0.01" min="0" value="0" required />
+        </div>
+        <div class="form-group">
+          <label for="contribMethod">Method</label>
+          <select id="contribMethod">
+            <option value="MoMo">MoMo</option>
+            <option value="Orange Money">Orange Money</option>
+            <option value="Cash">Cash</option>
+            <option value="Bank">Bank</option>
+            <option value="N/A">N/A</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="contribDate">Date</label>
+          <input type="date" id="contribDate" />
+        </div>
+        <div class="form-group">
+          <label for="contribNote">Status / Note</label>
+          <select id="contribNote">
+            <option value="Auto">Auto (by amount)</option>
+            <option value="Paid">Paid</option>
+            <option value="NA">NA</option>
+            <option value="Cover up">Cover up</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <button type="submit" class="btn btn-primary">Save Payment</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>🍲 Party Expenses</h2>
+      <form id="expenseForm" class="form-grid" style="margin-bottom: 16px;">
+        <div class="form-group">
+          <label for="expenseItem">Item</label>
+          <input type="text" id="expenseItem" placeholder="e.g. Rice & Chicken" required />
+        </div>
+        <div class="form-group">
+          <label for="expenseCategory">Category</label>
+          <select id="expenseCategory">
+            <option value="Food & Drinks">Food & Drinks</option>
+            <option value="Setup">Setup</option>
+            <option value="Live Stream">Live Stream</option>
+            <option value="Transport">Transport</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="expenseCost">Cost (USD)</label>
+          <input type="number" id="expenseCost" step="0.01" min="0.01" placeholder="0.00" required />
+        </div>
+        <div class="form-group">
+          <label for="expenseDate">Date</label>
+          <input type="date" id="expenseDate" />
+        </div>
+        <div class="form-group">
+          <button type="submit" class="btn btn-accent">Add Expense</button>
+        </div>
+      </form>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Category</th>
+              <th>Cost (USD)</th>
+              <th>Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="expensesBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>⚙️ Event Time & Export</h2>
+      <div class="toolbar">
+        <input type="text" id="eventTimeInput" placeholder="e.g. 2:00 PM GMT" />
+        <button type="button" class="btn btn-primary" onclick="updateEventTime()">Update Time</button>
+        <button type="button" class="btn btn-secondary" onclick="generateWhatsApp()">Generate WhatsApp Summary</button>
+        <button type="button" class="btn btn-secondary" onclick="downloadCSV()">Download CSV</button>
+        <button type="button" class="btn btn-accent" onclick="resetRecords()">Reset to Initial Records</button>
+      </div>
+
+      <div class="whatsapp-box" id="whatsappBox">
+        <textarea id="whatsappText" readonly></textarea>
+        <button type="button" class="btn btn-primary btn-sm" onclick="copyWhatsApp()">Copy Summary</button>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const STORAGE_KEY = "family_xmas_party_2026_v2";
+
+    const INITIAL_CONTRIBUTIONS = [
+      { name: "Lincoln Brown", pledged: 150, paid: 150, method: "Recorded", date: "2026-12-25", status: "Paid" },
+      { name: "Gedeh Neal", pledged: 50, paid: 50, method: "Recorded", date: "2026-12-25", status: "Paid" },
+      { name: "Rhoda Kamara", pledged: 10, paid: 10, method: "Recorded", date: "2026-12-25", status: "Paid" },
+      { name: "J.C. Hayes", pledged: 100, paid: 100, method: "Recorded", date: "2026-12-25", status: "Paid" },
+      { name: "Trokon Wayne", pledged: 100, paid: 100, method: "Recorded", date: "2026-12-25", status: "Paid" },
+      { name: "Frances", pledged: 10, paid: 10, method: "Recorded", date: "2026-12-25", status: "Paid" },
+      { name: "Uconjay Wayne", pledged: 0, paid: 0, method: "N/A", date: "-", status: "NA" },
+      { name: "Papoo Wayne", pledged: 0, paid: 0, method: "N/A", date: "-", status: "NA" },
+      { name: "Mame Wayne", pledged: 0, paid: 0, method: "N/A", date: "-", status: "NA" },
+      { name: "Love Hayes", pledged: 0, paid: 0, method: "N/A", date: "-", status: "NA" },
+      { name: "Children", pledged: 0, paid: 0, method: "N/A", date: "-", status: "Cover up" },
+      { name: "Ruth Jimmy", pledged: 0, paid: 0, method: "N/A", date: "-", status: "NA" }
+    ];
+
+    let state = {
+      eventTime: "To be shortlisted",
+      contributions: JSON.parse(JSON.stringify(INITIAL_CONTRIBUTIONS)),
+      expenses: []
+    };
+
+    function loadState() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        try {
+          state = JSON.parse(saved);
+        } catch (e) {
+          console.error("Failed to parse saved state", e);
+        }
+      }
+      render();
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    }
+
+    function formatUSD(num) {
+      return "$" + Number(num || 0).toFixed(2);
+    }
+
+    function getBadgeClass(status) {
+      if (status === "Paid") return "badge badge-paid";
+      if (status === "Cover up") return "badge badge-cover";
+      return "badge badge-na";
+    }
+
+    function render() {
+      document.getElementById("eventTimeDisplay").textContent = state.eventTime || "To be shortlisted";
+
+      const totalPledged = state.contributions.reduce((sum, c) => sum + Number(c.pledged || 0), 0);
+      const totalCollected = state.contributions.reduce((sum, c) => sum + Number(c.paid || 0), 0);
+      const totalSpent = state.expenses.reduce((sum, e) => sum + Number(e.cost || 0), 0);
+      const remaining = totalCollected - totalSpent;
+
+      document.getElementById("totalPledged").textContent = formatUSD(totalPledged);
+      document.getElementById("totalCollected").textContent = formatUSD(totalCollected);
+      document.getElementById("totalSpent").textContent = formatUSD(totalSpent);
+      document.getElementById("remainingBalance").textContent = formatUSD(remaining);
+
+      const cBody = document.getElementById("contributionsBody");
+      cBody.innerHTML = "";
+      state.contributions.forEach((c, idx) => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td><strong>${escapeHtml(c.name)}</strong></td>
+          <td>${formatUSD(c.pledged)}</td>
+          <td>${formatUSD(c.paid)}</td>
+          <td>${escapeHtml(c.method || "-")}</td>
+          <td>${escapeHtml(c.date || "-")}</td>
+          <td><span class="${getBadgeClass(c.status)}">${escapeHtml(c.status)}</span></td>
+          <td><button type="button" class="btn btn-secondary btn-sm" onclick="editContribution(${idx})">Edit</button></td>
+        `;
+        cBody.appendChild(tr);
+      });
+
+      const eBody = document.getElementById("expensesBody");
+      eBody.innerHTML = "";
+      if (state.expenses.length === 0) {
+        eBody.innerHTML = `<tr><td colspan="5" class="empty-msg">No expenses recorded yet.</td></tr>`;
+      } else {
+        state.expenses.forEach((e, idx) => {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td>${escapeHtml(e.item)}</td>
+            <td>${escapeHtml(e.category)}</td>
+            <td>${formatUSD(e.cost)}</td>
+            <td>${escapeHtml(e.date || "-")}</td>
+            <td><button type="button" class="btn btn-accent btn-sm" onclick="deleteExpense(${idx})">Remove</button></td>
+          `;
+          eBody.appendChild(tr);
+        });
+      }
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement("div");
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    document.getElementById("contributionForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("contribName").value.trim();
+      const pledged = parseFloat(document.getElementById("contribPledged").value) || 0;
+      const paid = parseFloat(document.getElementById("contribPaid").value) || 0;
+      const method = document.getElementById("contribMethod").value;
+      const dateInput = document.getElementById("contribDate").value;
+      const noteSelect = document.getElementById("contribNote").value;
+
+      if (!name) return;
+
+      let status = noteSelect;
+      if (status === "Auto") {
+        if (paid > 0 && paid >= pledged) status = "Paid";
+        else if (paid > 0) status = "Partial";
+        else status = "NA";
+      }
+
+      const dateStr = dateInput || (paid > 0 ? new Date().toISOString().split("T")[0] : "-");
+
+      const existingIdx = state.contributions.findIndex(
+        (c) => c.name.toLowerCase() === name.toLowerCase()
+      );
+
+      const record = { name, pledged, paid, method, date: dateStr, status };
+
+      if (existingIdx >= 0) {
+        state.contributions[existingIdx] = record;
+      } else {
+        state.contributions.push(record);
+      }
+
+      saveState();
+      render();
+      this.reset();
+    });
+
+    function editContribution(idx) {
+      const c = state.contributions[idx];
+      document.getElementById("contribName").value = c.name;
+      document.getElementById("contribPledged").value = c.pledged;
+      document.getElementById("contribPaid").value = c.paid;
+      const methodEl = document.getElementById("contribMethod");
+      if ([...methodEl.options].some((o) => o.value === c.method)) {
+        methodEl.value = c.method;
+      } else {
+        methodEl.value = "MoMo";
+      }
+      document.getElementById("contribDate").value = c.date && c.date !== "-" ? c.date : "";
+      document.getElementById("contribNote").value = ["Paid", "NA", "Cover up"].includes(c.status) ? c.status : "Auto";
+      document.getElementById("contribName").focus();
+    }
+
+    document.getElementById("expenseForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const item = document.getElementById("expenseItem").value.trim();
+      const category = document.getElementById("expenseCategory").value;
+      const cost = parseFloat(document.getElementById("expenseCost").value) || 0;
+      const date = document.getElementById("expenseDate").value || new Date().toISOString().split("T")[0];
+
+      if (!item || cost <= 0) return;
+
+      state.expenses.push({ item, category, cost, date });
+      saveState();
+      render();
+      this.reset();
+    });
+
+    function deleteExpense(idx) {
+      state.expenses.splice(idx, 1);
+      saveState();
+      render();
+    }
+
+    function updateEventTime() {
+      const val = document.getElementById("eventTimeInput").value.trim();
+      if (val) {
+        state.eventTime = val;
+        saveState();
+        render();
+        document.getElementById("eventTimeInput").value = "";
+      }
+    }
+
+    function generateWhatsApp() {
+      const totalCollected = state.contributions.reduce((s, c) => s + Number(c.paid || 0), 0);
+      const totalSpent = state.expenses.reduce((s, e) => s + Number(e.cost || 0), 0);
+      const balance = totalCollected - totalSpent;
+
+      let lines = [
+        "🎄 *Family Live Christmas Party 2026* 🎄",
+        "📍 Neal's Compound, Dixville, Montserrado County, Liberia",
+        `📅 Dec 26, 2026 | ⏰ ${state.eventTime}`,
+        "📲 MoMo: 0776868357",
+        "",
+        "*Contributions:*"
+      ];
+
+      state.contributions.forEach((c) => {
+        if (c.paid > 0) {
+          lines.push(`✅ ${c.name}: ${formatUSD(c.paid)} (${c.status})`);
+        } else {
+          lines.push(`⏳ ${c.name}: ${c.status}`);
+        }
+      });
+
+      lines.push("");
+      lines.push(`💰 *Total Collected:* ${formatUSD(totalCollected)}`);
+      lines.push(`🧾 *Total Spent:* ${formatUSD(totalSpent)}`);
+      lines.push(`💵 *Remaining Balance:* ${formatUSD(balance)}`);
+
+      const box = document.getElementById("whatsappBox");
+      document.getElementById("whatsappText").value = lines.join("\n");
+      box.style.display = "block";
+    }
+
+    function copyWhatsApp() {
+      const ta = document.getElementById("whatsappText");
+      ta.select();
+      document.execCommand("copy");
+      alert("WhatsApp summary copied!");
+    }
+
+    function downloadCSV() {
+      let csv = "Name,Pledged (USD),Paid (USD),Method,Date,Status\n";
+      state.contributions.forEach((c) => {
+        csv += `"${c.name.replace(/"/g, '""')}",${c.pledged},${c.paid},"${c.method}","${c.date}","${c.status}"\n`;
+      });
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "family_christmas_party_2026.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function resetRecords() {
+      if (confirm("Reset all contributions and expenses back to the initial notebook records?")) {
+        state = {
+          eventTime: "To be shortlisted",
+          contributions: JSON.parse(JSON.stringify(INITIAL_CONTRIBUTIONS)),
+          expenses: []
+        };
+        saveState();
+        render();
+      }
+    }
+
+    loadState();
+  </script>
+</body>
+</html>
